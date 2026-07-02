@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>د. محمد عبد الفتاح - استشاري الأطفال</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            font-family: 'Cairo', sans-serif !important;
+        }
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        .hero-bg {
+            background: url('img/back.png');
+        }
+        .about-section {
+            padding: 60px 0; 
+            background-color: #ffffff;
+        }
+        .about-container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        .about-content {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            text-align: right;
+        }
+        .about-image-wrapper {
+            border-radius: 24px;
+            padding: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .about-img {
+            max-width: 100%;
+            height: 80%;
+            border-radius: 16px;
+        }
+        .sub-title {
+            color: rgba(176, 122, 26, 1);
+            font-weight: 700;
+            font-size: 16px;
+        }
+        .about-heading {
+            font-size: 36px;
+            font-weight: 700;
+            line-height: 1.4;
+            color: #111111;
+        }
+        .about-heading .gold-highlight {
+            color: rgba(176, 122, 26, 1);
+        }
+        .about-description {
+            color: #666666;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        .quick-book-card {
+            background: #005f96;
+            padding: 15px 25px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            max-width: 550px;
+            margin-top: 10px;
+            box-shadow: 0 4px 15px rgba(0, 119, 182, 0.15);
+        }
+        .card-doctor-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .card-avatar {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            border: 2px solid black;
+        }
+        .card-text h4 {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 2px;
+        }
+        .card-text p {
+            font-size: 13px;
+            opacity: 0.85;
+        }
+        .btn-white, .btn-blue {
+            background-color: white;
+            color: #005f96;
+            padding: 8px 25px;
+            font-size: 14px;
+            font-weight: 700;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: 0.3s ease;
+        }
+        .btn {
+            background-color: #005f96;
+            color: white;
+            padding: 8px 25px;
+            font-size: 14px;
+            font-weight: 700;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: 0.3s ease;
+        }
+        .btn-white:hover {
+            background-color: #f0f0f0;
+        }
+        .stats-section {
+            background-color: #ffffff;
+            padding: 0 0 60px 0; 
+        }
+        .stats-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            justify-content: center;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .stats-grid {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        .stat-card {
+            color: #000;
+            background-color: #fcf8f5;
+            border: 1px solid #eaeaea;
+            border-radius: 16px;
+            padding: 30px;
+            text-align: right;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+        .stat-num-wrapper {
+            font-family: 'Urbanist', sans-serif;
+            font-size: 40px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            display: flex;
+            flex-direction: row-reverse;
+            justify-content: flex-end;
+        }
+        .stat-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #111111;
+            margin-bottom: 10px;
+        }
+        .stat-desc {
+            color: #666666;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .stat-card:hover, .stat-card:active {
+            border-color: #0084c7;
+            box-shadow: 0 15px 30px rgba(0, 132, 199, 0.15);
+            transform: translateY(-5px);
+        }
+        .stat-card:hover .stat-desc,
+        .stat-card:active .stat-desc {
+            filter: blur(0.5px);
+            opacity: 0.8;
+        }
+        .stat-number {
+            color: #0084c7;
+            font-weight: 800;
+            font-size: 2.6rem;
+            margin-bottom: 5px;
+            transition: transform 0.3s ease;
+        }
+        .stat-card:hover .stat-number {
+            transform: scale(1.05);
+        }
+        .services-section {
+            padding: 60px 0; 
+            background-color: #ffffff;
+        }
+        .services-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .services-header .section-title {
+            font-size: 36px;
+            font-weight: 700;
+            color: #111111;
+        }
+        .services-grid {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto 60px auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        .service-card {
+            background-color: #ffffff;
+            border: 1px solid #f2eff2;
+            border-radius: 16px;
+            padding: 35px 30px;
+            text-align: right;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.01);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .service-card-content {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            transition: filter 0.4s ease, opacity 0.4s ease, transform 0.4s ease;
+        }
+        .service-hover-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 153, 255, 0.04);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.4s ease;
+            z-index: 5;
+        }
+        .service-hover-arrow {
+            width: 54px;
+            height: 54px;
+            background-color: #0099ff;
+            color: #ffffff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            transform: scale(0.6) rotate(45deg);
+            transition: transform 0.4s ease;
+            box-shadow: 0 8px 20px rgba(0, 153, 255, 0.3);
+        }
+        .service-card:hover .service-card-content {
+            filter: blur(4px);
+            opacity: 0.6;
+            transform: scale(0.98);
+        }
+        .service-card:hover .service-hover-overlay {
+            opacity: 1;
+        }
+        .service-icon-circle {
+            width: 54px;
+            height: 54px;
+            background-color: #0099ff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            font-size: 24px;
+        }
+        .service-num-under {
+            font-family: 'Urbanist', sans-serif;
+            color: #0099ff;
+            font-size: 13px;
+            font-weight: 600;
+            opacity: 0.8;
+            direction: ltr;
+        }
+        .service-card h3 {
+            font-size: 22px;
+            font-weight: 700;
+            color: #111111;
+            margin-bottom: 12px;
+            margin-top: 10px;
+        }
+        .service-card p {
+            color: #666666;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+        .sec4-centered-header{
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .sec4-tag{
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #333333;
+        }
+        .testimonials-grid {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+        .testimonial-card {
+            background-color: #fffaf5; 
+            border-radius: 16px;
+            padding: 30px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            text-align: right;
+        }
+        .testimonial-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .quote-circle {
+            width: 36px;
+            height: 36px;
+            background-color: #0099ff;
+            color: #ffffff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            transform: scaleX(-1); 
+        }
+        .testimonial-stars {
+            color: #0099ff; 
+            font-size: 13px;
+        }
+        .testimonial-text {
+            color: #555555; 
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+        .testimonial-user {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .testimonial-user span {
+            font-size: 14px;
+            font-weight: 700;
+            color: #111111;
+        }
+        .testimonial-user img {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 20px; 
+            width: 100%;
+        }
+        .gallery-item {
+            width: 100%;
+            height: 380px; 
+            overflow: hidden;
+            border-radius: 12px; 
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; 
+            transition: transform 0.4s ease;
+        }
+        .sec4-section {
+            padding: 60px 0; 
+            background-color: #ffffff;
+        }
+        .gold-text {
+            color: #B07A1A;
+        }
+        .sec4-subtitle {
+            color: #666666;
+            font-size: 1.1rem;
+            margin-top: 8px;
+        }
+        .videos-grid {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto 60px auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+        .video-card {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            height: 320px;
+            cursor: pointer;
+        }
+        .video-card video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .video-play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 50px;
+            height: 50px;
+            background-color: #0099ff;
+            color: #ffffff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 3;
+        }
+        .all-videos-card {
+            background-color: #0099ff;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 30px;
+            text-decoration: none;
+            border-radius: 20px;
+            height: 320px;
+        }
+        .all-videos-card h3 {
+            color: #ffffff;
+            font-size: 24px;
+            font-weight: 700;
+        }
+        .contact-booking-section {
+            padding: 60px 0;
+            background-color: #ffffff;
+        }
+        .contact-booking-container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex; 
+            gap: 40px;
+        }
+        .booking-form-card {
+            flex: 1.1;
+            background-color: #cbeeff;
+            border-radius: 24px;
+            padding: 40px;
+        }
+        .booking-form-card h3 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 25px;
+            color: #111111;
+        }
+        .contact-info-side {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .contact-info-side h2 {
+            color: #0099ff;
+            font-size: 32px;
+            font-weight: 700;
+        }
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #555555;
+        }
+        .map-wrapper {
+            width: 100%;
+            flex: 1; 
+            min-height: 280px;
+            border-radius: 24px;
+            overflow: hidden;
+        }
+        .map-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .form-group {
+            margin-bottom: 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: 10px;
+            border: none;
+        }
+        .btn-submit-booking {
+            width: 100%;
+            background-color: #008cdb;
+            color: #ffffff;
+            padding: 14px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .blog-section {
+            padding: 80px 0;
+            background-color: #ffffff;
+        }
+        .blog-container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .blog-header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 45px;
+        }
+        .blog-main-heading {
+            font-size: 36px;
+            font-weight: 700;
+            color: #111111;
+        }
+        .btn-more-posts {
+            background-color: #008cdb;
+            color: #ffffff;
+            padding: 12px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        .blog-card {
+            display: flex;
+            flex-direction: column;
+            background-color: #ffffff;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid #f8f9fa;
+        }
+        .blog-img-wrapper {
+            position: relative;
+            height: 240px;
+        }
+        .blog-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .blog-date-badge {
+            position: absolute;
+            bottom: 15px;
+            right: 15px;
+            background-color: #ffffff;
+            border-radius: 10px;
+            padding: 6px 12px;
+            color: #111111;
+            z-index: 10;
+        }
+        .blog-card-content {
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            text-align: right;
+        }
+        .blog-category-tag {
+            color: #008cdb;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        .blog-card h4 {
+            font-size: 18px;
+            font-weight: 700;
+            color: #111111;
+        }
+        .blog-card-desc {
+            color: #777777;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .blog-read-more {
+            color: #008cdb;
+            font-weight: 700;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            text-decoration: none;
+            margin-top: 5px;
+        }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            color: #fff;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+        }
+        .video-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.85);
+            z-index: 9999;
+            display: none;
+            align-items: center;
+            justify-content: center;
+        }
+        .video-modal-content {
+            position: relative;
+            width: 90%;
+            max-width: 800px;
+            aspect-ratio: 16/9;
+        }
+        .video-modal video {
+            width: 100%;
+            height: 100%;
+        }
+        .close-modal {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            color: #ffffff;
+            font-size: 24px;
+        }
+        #mobileMenu {
+            transition: all 0.3s ease-in-out;
+            max-height: 0;
+            overflow: hidden;
+            opacity: 0;
+        }
+        #mobileMenu.active {
+            max-height: 400px;
+            opacity: 1;
+            padding: 16px 0;
+        }
+        @media (max-width: 768px) {
+            .lg\:col-span-5.flex.flex-col {
+                display: none !important;
+            }
+
+            .about-container {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            .quick-book-card {
+                flex-direction: column;
+                gap: 15px;
+                align-items: flex-start;
+                width: 100%;
+                max-width: 100%;
+            }
+            .quick-book-card .btn-white {
+                width: 100%;
+                text-align: center;
+            }
+
+            .gallery-grid {
+                display: flex !important;
+                flex-wrap: nowrap !important;
+                overflow-x: auto !important;
+                justify-content: flex-start !important;
+                gap: 15px !important;
+                padding-bottom: 15px;
+                scroll-snap-type: x mandatory;
+                -webkit-overflow-scrolling: touch;
+            }
+            .gallery-item {
+                flex: 0 0 280px !important; 
+                width: 280px !important;
+                height: 380px !important; 
+                scroll-snap-align: start;
+            }
+
+            .services-grid {
+                display: flex !important;
+                flex-wrap: nowrap !important;
+                overflow-x: auto !important;
+                gap: 20px !important;
+                padding-bottom: 15px;
+                scroll-snap-type: x mandatory;
+                -webkit-overflow-scrolling: touch;
+            }
+            .service-card {
+                flex: 0 0 85% !important;
+                scroll-snap-align: start;
+            }
+
+            .blog-grid, .testimonials-grid, .videos-grid {
+                display: flex !important;
+                flex-wrap: nowrap !important;
+                overflow-x: auto !important;
+                gap: 20px !important;
+                padding-bottom: 15px;
+                scroll-snap-type: x mandatory;
+                -webkit-overflow-scrolling: touch;
+            }
+            .blog-card, .testimonial-card, .video-card, .all-videos-card {
+                flex: 0 0 85% !important;
+                scroll-snap-align: start;
+            }
+            
+            .blog-card-content {
+                display: flex !important;
+                flex-direction: column !important;
+            }
+            .blog-read-more {
+                display: flex !important;
+            }
+
+            .gallery-grid::-webkit-scrollbar, 
+            .services-grid::-webkit-scrollbar, 
+            .testimonials-grid::-webkit-scrollbar, 
+            .blog-grid::-webkit-scrollbar,
+            .videos-grid::-webkit-scrollbar {
+                height: 5px;
+            }
+            .gallery-grid::-webkit-scrollbar-thumb, 
+            .services-grid::-webkit-scrollbar-thumb, 
+            .testimonials-grid::-webkit-scrollbar-thumb, 
+            .blog-grid::-webkit-scrollbar-thumb,
+            .videos-grid::-webkit-scrollbar-thumb {
+                background: #0099ff;
+                border-radius: 10px;
+            }
+
+            .contact-booking-container {
+                flex-direction: column;
+            }
+            .blog-header-flex {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white min-h-screen hero-bg flex flex-col justify-between">
+    <header class="container mx-auto px-6 py-4 shrink-0 bg-gray-900/80 backdrop-blur-md sticky top-0 z-50">
+        <div class="flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 border-2 border-sky-400 rounded-full flex items-center justify-center">
+                    <span class="text-xs text-sky-400"><img src="img/logo.svg"></span>
+                </div>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 text-gray-200">
+                <a href="index2.html" class="text-[#38bdf8] border-b-2 border-[#38bdf8] pb-1 font-semibold">الرئيسية</a>
+                <a href="about.html" class="hover:text-white transition">عن الدكتور</a>
+                <a href="servs.html" class="hover:text-white transition">خدماتنا</a>
+                <a href="blog.html" class="hover:text-white transition">المدونة</a>
+                <a href="contact.html" class="hover:text-white transition">تواصل معنا</a>
+            </nav>
+            
+            <div class="flex items-center gap-4">
+                <a href="https://calendar.google.com/calendar/u/0/r" class="hidden sm:flex bg-[#008ccf] hover:bg-[#0076b0] text-white font-bold text-[14px] w-[140px] h-[44px] items-center justify-center rounded-lg shadow-lg transition"> حجز موعد</a>
+                <button id="menuBtn" class="block md:hidden text-gray-200 hover:text-white focus:outline-none" aria-label="Toggle Menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="md:hidden flex flex-col gap-4 text-right">
+            <a href="index2.html" class="text-[#38bdf8] font-semibold block px-2 py-1">الرئيسية</a>
+            <a href="about.html" class="text-gray-200 hover:text-white transition block px-2 py-1">عن الدكتور</a>
+            <a href="servs.html" class="text-gray-200 hover:text-white transition block px-2 py-1">خدماتنا</a>
+            <a href="blog.html" class="text-gray-200 hover:text-white transition block px-2 py-1">المدونة</a>
+            <a href="contact.html" class="text-gray-200 hover:text-white transition block px-2 py-1">تواصل معنا</a>
+            <a href="https://calendar.google.com/calendar/u/0/r" class="bg-[#008ccf] text-white text-center font-bold py-2 rounded-lg block mt-2">حجز موعد</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center flex-grow">
+        <div class="lg:col-span-7 space-y-6 text-right py-12">
+            <h1 class="text-3xl md:text-5xl font-bold leading-tight space-y-2">
+                <span class="block text-white">د. محمد عبد الفتاح</span>
+                <span class="block text-white">استشاري الأطفال وحديثي الولادة</span>
+                <span class="block text-white">بالمنصورة</span>
+            </h1>
+            
+            <p class="text-gray-300 text-base md:text-lg max-w-2xl leading-relaxed">
+                متابعة نمو الأطفال منذ الولادة وحتى المراهقة، وتشخيص وعلاج أمراض الأطفال، ورعاية حديثي الولادة بأحدث الأساليب الطبية لضمان نمو صحي وسليم لطفلك.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-4">
+                <a href="https://calendar.google.com/calendar/u/0/r" class="bg-[#008ccf] hover:bg-[#0076b0] text-white font-semibold px-8 py-3.5 rounded-lg shadow-lg flex items-center gap-2 transition">
+                    حجز موعد
+                </a>
+                <a href="servs.html" class="bg-white/10 hover:bg-white/20 text-white font-semibold px-8 py-3.5 rounded-lg border border-white/20 flex items-center gap-2 transition">
+                    خدماتنا <span class="text-xs">↗</span>
+                </a>
+            </div>
+            <hr class="border-white/10 my-6">
+            <div class="flex flex-wrap items-center gap-8 pt-2">
+                <div class="space-y-1">
+                    <div class="flex text-amber-400 gap-1 text-xl">
+                        ★★★★★
+                    </div>
+                    <p class="text-2xl font-bold">4.9 <span class="text-sm text-gray-400 font-normal">/4.9</span></p>
+                </div>
+                <div class="hidden sm:block h-12 w-[1px] bg-white/20"></div>
+                <div class="flex items-center gap-3">
+                    <div class="flex flex-col items-start gap-2">
+                        <div class="flex flex-row-reverse shadow-sm">
+                            <div class="w-10 h-10 rounded-full border-2 border-gray-800 bg-gray-700 flex items-center justify-center text-xs font-bold text-white">-ml-3">+</div>
+                            <img class="w-10 h-10 rounded-full border-2 border-gray-800 object-cover -ml-3" src="img/back.png" alt="User">
+                            <img class="w-10 h-10 rounded-full border-2 border-gray-800 object-cover -ml-3" src="img/g1.png" alt="User">
+                            <img class="w-10 h-10 rounded-full border-2 border-gray-800 object-cover -ml-3" src="img/doc.png" alt="User">
+                        </div>
+                        <p class="text-sm font-semibold text-gray-200 mt-1">موثوق من 500+ أسرة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="lg:col-span-5 flex flex-col items-center justify-end h-full relative self-end">
+            <div class="absolute bottom-1/2 -left-4 bg-[#0284c7] text-white px-4 py-2 rounded-lg shadow-lg flex items-center gap-3 transform -rotate-6 z-10">
+                <div class="text-right">
+                    <p class="text-sm font-bold tracking-wider">123-456-7890</p>
+                    <p class="text-[10px] text-sky-100 uppercase">24/7 Emergency Service</p>
+                </div>
+                <div class="bg-white text-[#0284c7] w-9 h-9 rounded-full flex items-center justify-center">
+                    <img src="img/phone.svg" alt="">
+                </div>
+            </div>
+            <img src="img/doc.png" alt="د. محمد عبد الفتاح" class="w-full max-w-sm object-contain block mt-auto drop-shadow-2xl align-bottom">
+        </div>
+    </main>
+
+    <section class="about-section">
+        <div class="about-container">
+            <div class="about-content">
+                <span class="sub-title">عن الدكتور</span>
+                <h2 class="about-heading">خبرة طبية متخصصة <span class="gold-highlight">لرعاية طفلك</span> منذ اليوم الأول</h2>
+                <p class="about-description">
+                    يقدم د. محمد عبدالفتاح خدمات متكاملة في طب الأطفال وحديثي الولادة، مع خبرة تمتد لأكثر من 25 عامًا في تشخيص وعلاج الأمراض الشائعة والمزمنة للأطفال ومتابعة نموهم الصحي.
+                </p>
+                <div>
+                    <a href="about.html" class="btn" style="padding: 10px 30px;">المزيد عن الدكتور</a>
+                </div>
+                <div class="quick-book-card">
+                    <div class="card-doctor-info">
+                        <img src="img/g4.png" alt="دكتور" class="card-avatar">
+                        <div class="card-text">
+                            <h4>د/ محمد عبدالفتاح</h4>
+                            <p>استشاري الأطفال وحديثي الولادة</p>
+                        </div>
+                    </div>
+                    <a href="https://calendar.google.com/" target="_blank" class="btn-white">حجز موعد</a>
+                </div>
+            </div>
+            <div class="about-image-wrapper">
+                <img src="img/g4.png" alt="دكتور محمد عبد الفتاح" class="about-img">
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-section">
+        <div class="stats-container">
+            <div class="stat-card" style="flex: 1 1 300px;">
+                <div class="stat-number-wrapper">
+                    <span class="stat-number" data-target="25">0</span>
+                </div>
+                <h3>عاماً من الخبرة</h3>
+                <p>خبرة ممتدة في تشخيص وعلاج أمراض الأطفال وحديثي الولادة مع متابعة آلاف الحالات عبر مختلف المراحل العمرية.</p>
+            </div>
+            <div class="stat-card" style="flex: 1 1 300px;">
+                <div class="stat-number-wrapper">
+                    <span class="stat-number" data-target="95" data-suffix="%">0</span>
+                </div>
+                <h3>نسبة رضا أولياء الأمور</h3>
+                <p>نحرص على تقديم تجربة طبية متميزة تجمع بين الخبرة العلمية والاهتمام الإنساني الفائق بكل طفل وأسرة.</p>
+            </div>
+            <div class="stat-card" style="flex: 1 1 300px;">
+                <div class="stat-number-wrapper">
+                    <span class="stat-number" data-target="1000">0</span>
+                </div>
+                <h3>حالة تم رصدها بالكامل</h3>
+                <p>رعاية شاملة ومستمرة للأطفال لضمان سلامة بنيتهم الجسدية والصحية بشكل مثالي من اليوم الأول.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="services-section">
+        <div class="services-header">
+            <span class="section-tag">خدماتنا</span>
+            <h2 class="section-title">خدمات متخصصة <span style="color:#b38428">لرعاية طفلك</span></h2>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-hover-overlay">
+                    <div class="service-hover-arrow"><i class="fa-solid fa-arrow-left"><img src="img/solar_arrow-up-broken.svg"></i></div>
+                </div>
+                <div class="service-card-content">
+                    <div class="service-top-row">
+                        <div class="service-icon-container">
+                            <div class="service-icon-circle"><i class="fa-solid fa-baby"><img src="img/Babys Room [Vectorized].svg" alt=""></i></div>
+                            <span class="service-num-under">001/</span>
+                        </div>
+                    </div>
+                    <h3>متابعة حديثي الولادة</h3>
+                    <p>متابعة النمو الطبيعي للطفل بعد الولادة والكشف المبكر عن أي مشكلات صحية.</p>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-hover-overlay">
+                    <div class="service-hover-arrow"><i class="fa-solid fa-arrow-left"><img src="img/solar_arrow-up-broken.svg"></i></div>
+                </div>
+                <div class="service-card-content">
+                    <div class="service-top-row">
+                        <div class="service-icon-container">
+                            <div class="service-icon-circle"><i class="fa-solid fa-baby"><img src="img/Babys Room [Vectorized].svg" alt=""></i></div>
+                            <span class="service-num-under">002/</span>
+                        </div>
+                    </div>
+                    <h3>متابعة النمو والتطور</h3>
+                    <p>تقييم مستمر لمراحل النمو الجسدي والعقلي.</p>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-hover-overlay">
+                    <div class="service-hover-arrow"><i class="fa-solid fa-arrow-left"><img src="img/solar_arrow-up-broken.svg"></i></div>
+                </div>
+                <div class="service-card-content">
+                    <div class="service-top-row">
+                        <div class="service-icon-container">
+                            <div class="service-icon-circle"><i class="fa-solid fa-baby"><img src="img/Babys Room [Vectorized].svg" alt=""></i></div>
+                            <span class="service-num-under">003/</span>
+                        </div>
+                    </div>
+                    <h3>التطعيمات</h3>
+                    <p>متابعة جدول التطعيمات الأساسية والإضافية.</p>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-hover-overlay">
+                    <div class="service-hover-arrow"><i class="fa-solid fa-arrow-left"><img src="img/solar_arrow-up-broken.svg"></i></div>
+                </div>
+                <div class="service-card-content">
+                    <div class="service-top-row">
+                        <div class="service-icon-container">
+                            <div class="service-icon-circle"><i class="fa-solid fa-baby"><img src="img/Babys Room [Vectorized].svg" alt=""></i></div>
+                            <span class="service-num-under">004/</span>
+                        </div>
+                    </div>
+                    <h3>علاج أمراض الأطفال</h3>
+                    <p>تشخيص وعلاج الأمراض الشائعة والمزمنة للأطفال.</p>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-hover-overlay">
+                    <div class="service-hover-arrow"><i class="fa-solid fa-arrow-left"><img src="img/solar_arrow-up-broken.svg"></i></div>
+                </div>
+                <div class="service-card-content">
+                    <div class="service-top-row">
+                        <div class="service-icon-container">
+                            <div class="service-icon-circle"><i class="fa-solid fa-baby"><img src="img/Babys Room [Vectorized].svg" alt=""></i></div>
+                            <span class="service-num-under">005/</span>
+                        </div>
+                    </div>
+                    <h3>التغذية والرضاعة</h3>
+                    <p>إرشادات طبية لضمان نمو صحي وسليم.</p>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-hover-overlay">
+                    <div class="service-hover-arrow"><i class="fa-solid fa-arrow-left"><img src="img/solar_arrow-up-broken.svg"></i></div>
+                </div>
+                <div class="service-card-content">
+                    <div class="service-top-row">
+                        <div class="service-icon-container">
+                            <div class="service-icon-circle"><i class="fa-solid fa-baby"><img src="img/Babys Room [Vectorized].svg" alt=""></i></div>
+                            <span class="service-num-under">006/</span>
+                        </div>
+                    </div>
+                    <h3>استشارات الأطفال اونلاين</h3>
+                    <p>متابعة طبية متخصصة لجميع المراحل العمرية اونلاين بحجز مسبق.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="sec4-centered-header">
+            <h2 class="sec4-tag">فيديوهات <span class="gold-text">ونصائح طبية</span> للأطفال</h2>
+            <p class="sec4-subtitle">تابع أحدث فيديوهات التوعية الطبية والنصائح المهمة للأمهات حول صحة الأطفال وحديثي الولادة.</p>
+        </div>
+
+        <div class="videos-grid">
+            <div class="video-card" onclick="openVideoModal('v1.mp4')">
+                <div class="video-play-btn"><i class="fa-solid fa-play"><img src="img/solar_play-bold-duotone.svg"></i></div>
+                <video controls poster="img/cover.jpeg" width="80%" height="90%">
+                    <source src="img/v1.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="video-card" onclick="openVideoModal('v2.mp4')">
+                <div class="video-play-btn"><i class="fa-solid fa-play"><img src="img/solar_play-bold-duotone.svg"></i></div>
+                <video controls poster="img/cover2.jpeg" width="100%">
+                    <source src="img/v2.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="video-card" onclick="openVideoModal('video3.mp4')">
+                <div class="video-play-btn"><i class="fa-solid fa-play"><img src="img/solar_play-bold-duotone.svg"></i></div>
+                <video controls poster="img/vedio.png" width="80%" height="90%">
+                    <source src="v1.mp4" type="video/mp4">
+                </video>
+            </div>
+            <a href="#" class="video-card all-videos-card">
+                <div class="arrow-icon"><i class="fa-solid fa-arrow-up"><img src="img/solar_arrow-up-broken.svg"></i></div>
+                <h3>كل الفيديوهات</h3>
+            </a>
+        </div>
+
+        <div class="sec4-centered-header mt-5">
+            <h2 class="sec4-tag">بيئة طبية مجهزة <span class="gold-text">لرعاية طفلك</span></h2>
+            <p class="sec4-subtitle">أحدث الأجهزة الطبية وعيادة مصممة لتوفير الراحة والأمان للأطفال وأولياء الأمور.</p>
+        </div>
+
+        <section class="gallery section py-4" id="gallery">
+            <div class="container-fluid px-md-5"> 
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="img/g1.png" alt="عيادة الأطفال">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/g4.png" alt="عيادة الأطفال">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/g3.png" alt="عيادة الأطفال">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/g2.png" alt="عيادة الأطفال">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/g5.png" alt="عيادة الأطفال">
+                    </div>
+                </div> 
+            </div>
+        </section>
+    </section>
+
+    <section class="sec4-section">
+        <div class="sec4-centered-header">
+            <h2 class="sec4-tag"><span style="color: #b38428;">آراء الأمهات</span> عن د. محمد عبدالفتاح</h2>
+            <p class="sec4-subtitle">تجارب حقيقية من أولياء الأمور مع متابعة الأطفال وحديثي الولادة داخل العيادة.</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-top">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <div class="quote-circle"><i class="fa-solid fa-quote-right"><img src="img/com.png"></i></div>
+                </div>
+                <p class="testimonial-text">افضل دكتور اطفال في المنصورة بجد انقذنا والحمدلله كان سبب في علاج ابني من الصفرا</p>
+                <div class="testimonial-user">
+                    <img src="img/user1.jpg" alt="ام أحمد">
+                    <span>ام أحمد</span>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-top">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <div class="quote-circle"><i class="fa-solid fa-quote-right"><img src="img/com.png"></i></div>
+                </div>
+                <p class="testimonial-text">دكتور ممتاز ماشاء الله عليه ومريح في الكلام بيسمع الام ربنا يكرمه دايما يارب</p>
+                <div class="testimonial-user">
+                    <img src="img/user1.jpg" alt="ام ايمان">
+                    <span>ام ايمان</span>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-top">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <div class="quote-circle"><i class="fa-solid fa-quote-right"><img src="img/com.png"></i></div>
+                </div>
+                <p class="testimonial-text">دكتور محمد ربنا يحفظه خلوق جدا و مستمع جيد و بتاخد وقتك في الكشف باستفاضه و تبقي ماشي مرتاح</p>
+                <div class="testimonial-user">
+                    <img src="img/user1.jpg" alt="ام ياسين">
+                    <span>ام ياسين</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-booking-section">
+        <div class="contact-booking-container">
+            <div class="booking-form-card">
+                <h3>حجز موعد</h3>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label>الاسم</label>
+                        <input type="text" placeholder="الاسم بالكامل" required>
+                    </div>
+                    <div class="form-group">
+                        <label>اختر الخدمة</label>
+                        <select required>
+                            <option value="" disabled selected>Select a Doctor</option>
+                            <option value="1">متابعة حديثي الولادة</option>
+                            <option value="2">علاج أمراض الأطفال</option>
+                            <option value="3">استشارة أونلاين</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>رقم الهاتف</label>
+                        <input type="tel" placeholder="رقم الهاتف" required>
+                    </div>
+                    <div class="form-group">
+                        <label>التاريخ</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>الوقت</label>
+                        <input type="time" required>
+                    </div>
+                    <button type="submit" class="btn-submit-booking">احجز موعد الآن</button>
+                </form>
+            </div>
+
+            <div class="contact-info-side">
+                <div>
+                    <h2>تواصل معنا</h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fa-solid fa-location-dot"><img src="img/tdesign_location-filled.svg" alt=""></i>
+                            <span>المنصورة : شارع جمال الدين الافغاني برج الفراج - شارع المحطة الدولية(الأتوبيس القديم)</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+20 10 33928245</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-wrapper">
+                    <a href="https://maps.app.goo.gl/jZ8UcRRqoLm4kRjv5">
+                        <img src="img/Rectangle.png" alt="خريطة الموقع">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="blog-section">
+        <div class="blog-container">
+            <div class="blog-header-flex">
+                <div class="blog-title-box">
+                    <span class="blog-tag">المدونات والمقالات</span>
+                    <h2 class="blog-main-heading">من مدونتنا: نصائح<br>ورؤى</h2>
+                </div>
+                <a href="#" class="btn-more-posts">المزيد من المقالات</a>
+            </div>
+
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-img-wrapper">
+                        <img src="img/Blog Image.png" alt="أساسيات غرفة الطوارئ">
+                        <div class="blog-date-badge">
+                            <span class="block text-xl font-bold">20</span>
+                            <span class="block text-xs">الثلاثاء</span>
+                        </div>
+                    </div>
+                    <div class="blog-card-content">
+                        <a href="#" class="blog-category-tag">الدعم الطبي</a>
+                        <h4>أساسيات غرفة الطوارئ: العلامات التي تتطلب اهتمامًا فوريًا</h4>
+                        <p class="blog-card-desc">تعرفي على أهم العلامات والأعراض الحرجة التي تستدعي التوجه الفوري بطفلك إلى الطوارئ دون تأخير لضمان سلامته.</p>
+                        <a href="#" class="blog-read-more">اقرأ المزيد <i class="fa-solid fa-arrow-left"></i></a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-img-wrapper">
+                        <img src="img/Blog Image-1.png" alt="التعرف على اللحظات الحرجة">
+                        <div class="blog-date-badge">
+                            <span class="block text-xl font-bold">20</span>
+                            <span class="block text-xs">الثلاثاء</span>
+                        </div>
+                    </div>
+                    <div class="blog-card-content">
+                        <a href="#" class="blog-category-tag">الرعاية الصحية</a>
+                        <h4>التعرف على اللحظات الحرجة: المؤشرات الرئيسية لزيارات غرفة الطوارئ</h4>
+                        <p class="blog-card-desc">دليلك الشامل لفهم المؤشرات الحيوية والتغيرات المفاجئة في سلوك أو صحة الرضيع التي تتطلب رعاية طبية عاجلة.</p>
+                        <a href="#" class="blog-read-more">اقرأ المزيد <i class="fa-solid fa-arrow-left"></i></a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-img-wrapper">
+                        <img src="img/Blog Image-2.png" alt="عندما تشتد الحاجة">
+                        <div class="blog-date-badge">
+                            <span class="block text-xl font-bold">20</span>
+                            <span class="block text-xs">الثلاثاء</span>
+                        </div>
+                    </div>
+                    <div class="blog-card-content">
+                        <a href="#" class="blog-category-tag">رعاية المرضى</a>
+                        <h4>عندما تشتد الحاجة: العلامات الأساسية لرعاية غرفة الطوارئ</h4>
+                        <p class="blog-card-desc">كيف تتصرفين في الأوقات الصعبة؟ نصائح طبية هامة من الدكتور لمساعدتك على اتخاذ القرار الصحيح لحماية طفلك.</p>
+                        <a href="#" class="blog-read-more">اقرأ المزيد <i class="fa-solid fa-arrow-left"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div style="background-color: white;">
+        <section class="w-full max-w-6xl mx-auto px-6 my-16 text-center">
+            <div class="p-8 md:p-14 rounded-[25px] shadow-xl relative overflow-hidden text-white" style="background: linear-gradient(180deg, #11a0e5 0%, #0088cf 100%);">
+                <h2 class="text-3xl md:text-4xl font-extrabold mb-4 text-white">احجز موعد لطفلك الآن</h2>
+                <p class="text-white/95 max-w-2xl mx-auto mb-8 text-base md:text-lg leading-relaxed">
+                    احصل على استشارة طبية متخصصة ومتابعة دقيقة لصحة طفلك مع أفضل دكتور أطفال وحديثي الولادة بالمنصورة
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="https://wa.me/201033928245" target="_blank" class="bg-white hover:bg-opacity-90 text-[#0088cf] font-bold rounded-full px-10 py-3 transition duration-300 shadow-md inline-block">
+                        <i class="fa-solid fa-phone-flip ml-2"></i> اتصل بنا
+                    </a>
+                    <a href="https://wa.me/201033928245" target="_blank" class="bg-transparent hover:bg-white hover:text-[#0088cf] text-white border-2 border-white font-bold rounded-full px-10 py-3 transition duration-300 shadow-md inline-block">
+                        <i class="fa-brands fa-whatsapp ml-2"></i> واتساب
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <footer class="w-full max-w-6xl mx-auto px-6 mb-12 text-right" dir="rtl">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+                <div class="lg:col-span-4 bg-[#0088cf] rounded-[25px] min-h-[260px] md:min-h-[320px] flex items-center justify-center p-6 shadow-md">
+                    <a href="index.html"><img src="img/logo.png" class="max-w-[210px] w-full h-auto object-contain" alt="د. محمد عبدالفتاح"></a>
+                </div>
+                <div class="lg:col-span-8 bg-[#eef7fc] rounded-[25px] p-8 md:p-10 flex flex-col justify-between shadow-md">
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+                        <div class="md:col-span-4 order-2 md:order-1">
+                            <ul class="space-y-4 p-0 m-0 list-none">
+                                <li><a href="#" class="text-gray-700 hover:text-[#0088cf] font-semibold transition duration-300 inline-block hover:translate-x-[-5px]"><i class="fa-solid fa-angle-left text-[#0088cf] ml-2 text-xs"></i> الرئيسية</a></li>
+                                <li><a href="about.html" class="text-gray-700 hover:text-[#0088cf] font-semibold transition duration-300 inline-block hover:translate-x-[-5px]"><i class="fa-solid fa-angle-left text-[#0088cf] ml-2 text-xs"></i> عن الدكتور</a></li>
+                                <li><a href="servs.html" class="text-gray-700 hover:text-[#0088cf] font-semibold transition duration-300 inline-block hover:translate-x-[-5px]"><i class="fa-solid fa-angle-left text-[#0088cf] ml-2 text-xs"></i> خدماتنا</a></li>
+                                <li><a href="blog.html" class="text-gray-700 hover:text-[#0088cf] font-semibold transition duration-300 inline-block hover:translate-x-[-5px]"><i class="fa-solid fa-angle-left text-[#0088cf] ml-2 text-xs"></i> مكتبة الفيديوهات</a></li>
+                                <li><a href="contact.html" class="text-gray-700 hover:text-[#0088cf] font-semibold transition duration-300 inline-block hover:translate-x-[-5px]"><i class="fa-solid fa-angle-left text-[#0088cf] ml-2 text-xs"></i> تواصل معنا</a></li>
+                            </ul>
+                        </div>
+                        <div class="md:col-span-8 text-center md:text-right order-1 md:order-2 space-y-2">
+                            <h3 class="text-2xl md:text-3xl font-extrabold text-gray-900">د. محمد عبدالفتاح</h3>
+                            <h5 class="text-[#0088cf] text-lg font-bold">استشاري الأطفال وحديثي الولادة</h5>
+                            <p class="text-gray-600 text-sm md:text-base leading-relaxed">
+                                يقدم خدمات تشخيص وعلاج أمراض الأطفال، متابعة حديثي الولادة، متابعة النمو والتغذية، التطعيمات والاستشارات الطبية المتخصصة للأطفال، مع خبرة تتجاوز 25 عاماً في تقديم رعاية صحية متكاملة.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="border-t border-[#d6effd] mt-8 pt-6 flex flex-col md:flex-row justify-between items-center gap-3 text-sm text-gray-500">
+                        <span>تم التطوير والإدارة بواسطة <strong class="text-gray-800">COMMA</strong></span>
+                        <span>Copyright © 2026</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-4 gap-4 mt-6">
+                <a href="https://wa.me/201033928245" target="_blank" class="h-[75px] md:h-[95px] bg-[#d6effd] hover:bg-[#0088cf] text-[#0088cf] hover:text-white rounded-[20px] text-2xl md:text-3xl flex items-center justify-center transition duration-300 shadow-sm transform hover:-translate-y-1">
+                    <i class="fa-brands fa-whatsapp"><img src="img/ri_whatsapp-fill.svg"></i>
+                </a>
+                <a href="https://www.tiktok.com/@dr.mohammed.a.fat?_r=1&_t=ZS-97VqMUCU3IQ" target="_blank" class="h-[75px] md:h-[95px] bg-[#d6effd] hover:bg-[#0088cf] text-[#0088cf] hover:text-white rounded-[20px] text-2xl md:text-3xl flex items-center justify-center transition duration-300 shadow-sm transform hover:-translate-y-1">
+                    <i class="fa-brands fa-tiktok"><img src="img/ic_outline-tiktok.svg"></i>
+                </a>
+                <a href="https://www.instagram.com/dr.mohamedabdelfataah?igsh=MXFhYTd0aHJoZnpyeQ==" target="_blank" class="h-[75px] md:h-[95px] bg-[#d6effd] hover:bg-[#0088cf] text-[#0088cf] hover:text-white rounded-[20px] text-2xl md:text-3xl flex items-center justify-center transition duration-300 shadow-sm transform hover:-translate-y-1">
+                    <i class="fa-brands fa-instagram"><img src="img/lets-icons_insta-fill.svg"></i>
+                </a>
+                <a href="https://www.facebook.com/share/18nZbh1mAA/" target="_blank" class="h-[75px] md:h-[95px] bg-[#d6effd] hover:bg-[#0088cf] text-[#0088cf] hover:text-white rounded-[20px] text-2xl md:text-3xl flex items-center justify-center transition duration-300 shadow-sm transform hover:-translate-y-1">
+                    <i class="fa-brands fa-facebook-f"><img src="img/SVG.svg"></i>
+                </a>
+            </div>
+        </footer>
+    </div>
+
+    <div class="video-modal" id="videoModal" onclick="closeVideoModal()">
+        <div class="video-modal-content" onclick="event.stopPropagation()">
+            <button class="close-modal" onclick="closeVideoModal()"><i class="fa-solid fa-xmark"></i></button>
+            <video id="modalVideo" controls>
+                <source src="" type="video/mp4">
+            </video>
+        </div>
+    </div>
+
+    <a href="https://wa.me/201033928245" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"><img src="img/whatsapp.png"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // كود تشغيل وإغلاق القائمة في الموبايل
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+        });
+
+        // إغلاق المنيو تلقائياً عند الضغط على أي لينك داخله
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+            });
+        });
+
+        // العداد الرقمي لقسم الإحصائيات
+        document.addEventListener("DOMContentLoaded", () => {
+            const counters = document.querySelectorAll('.stat-number');
+            counters.forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-target'), 10);
+                const suffix = counter.getAttribute('data-suffix') || "";
+                let count = 0;
+                const duration = 2000; 
+                const frameRate = 1000 / 60; 
+                const totalFrames = Math.round(duration / frameRate);
+                const increment = target / totalFrames;
+                let frame = 0;
+                
+                const animate = () => {
+                    frame++;
+                    count += increment;
+                    if (frame < totalFrames) {
+                        counter.innerText = `+${Math.floor(count)}${suffix}`;
+                        requestAnimationFrame(animate);
+                    } else {
+                        counter.innerText = `+${target}${suffix}`;
+                    }
+                };
+                animate();
+            });
+        });
+    </script>
+</body>
+</html>
